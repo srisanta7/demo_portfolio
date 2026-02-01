@@ -47,7 +47,7 @@ const Projects: React.FC = () => {
             <h2 className="text-3xl md:text-5xl font-display font-bold text-white mb-4">Selected Work</h2>
             <p className="text-slate-400 max-w-lg">A glimpse into my recent development projects. Each piece is crafted with attention to detail and performance.</p>
           </div>
-          <a href="#" className="hidden md:block text-blue-400 hover:text-blue-300 font-medium transition-colors">View All Projects -></a>
+          <a href="#" className="hidden md:block text-blue-400 hover:text-blue-300 font-medium transition-colors">View All Projects</a>
         </div>
 
         <motion.div 
@@ -94,7 +94,7 @@ const Projects: React.FC = () => {
         </motion.div>
 
         <div className="mt-12 text-center md:hidden">
-          <a href="#" className="text-blue-400 font-medium">View All Projects -></a>
+          <a href="#" className="text-blue-400 font-medium">View All Projects</a>
         </div>
       </div>
     </section>

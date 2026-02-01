@@ -1,7 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Mail, Phone, MapPin, Send } from 'lucide-react';
-import { fadeInUp } from '../utils/animations';
+import { fadeInUp } from "../utils/animations";
+
 
 const Contact: React.FC = () => {
   const handleSubmit = (e: React.FormEvent) => {
